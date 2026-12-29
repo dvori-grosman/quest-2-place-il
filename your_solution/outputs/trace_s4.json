@@ -1,0 +1,93 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "מבקש כרטיס הצעה לכל יעד: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "destination",
+    "action": "veto",
+    "summary": "ETH: היעד אינו מוגדר כחו\"ל כנדרש על ידי ההנהלה.",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "destination",
+    "action": "veto",
+    "summary": "ATH: ליעל דרכון בתוקף עד 2027-05-20 בעוד שנדרש תוקף עד 2027-06-11.",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "destination",
+    "action": "propose",
+    "summary": "ETH: לא אפשרי, מ-1200 ₪, טיסות מהירות המעניקות מקסימום זמן שהות ביעד; ATH: לא אפשרי, מ-7125 ₪, טיסות המעניקות מקסימום שעות פעילות ביעד בתוספת מחיר קטנה; LON: אפשרי, מ-15625 ₪, כרטיסים זולים המותאמים למגבלת התקציב של הקבוצה. כלים: get_entry_facts, get_transport",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-7600 ₪, יש מלון שקט המתאים למי שביקש שקט; ATH: אפשרי, מ-6160 ₪, אין ביעד מלון שקט עבור מי שביקש; LON: אפשרי, מ-5680 ₪, יש מלון שקט המתאים למי שביקש שקט. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-0 ₪, טבע ושקט לנועה, חיי לילה לאיתי ואוכל צמחוני במחירים נגישים.; ATH: אפשרי, מ-0 ₪, טבע ושקט ברכבל לנועה לצד חיי לילה לאיתי בעלויות סבירות.; LON: אפשרי, מ-0 ₪, פארקים שקטים בחינם לנועה, בילוי ערב לאיתי ומסעדה צמחונית מצוינת.. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "travel_agent",
+    "action": "veto",
+    "summary": "LON: המינימום 21305 ₪, התקציב 17000 ₪",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "תדריך: ETH, מלונות עד 7600 ₪, פעילויות עד 6600 ₪, משחרר abroad_only; ATH, מלונות עד 6160 ₪, פעילויות עד 3465 ₪, משחרר passport; LON, מלונות עד 5680 ₪, פעילויות עד 0 ₪, משחרר budget. אילת מאפשרת עמידה בתקציב הקבוצה וכוללת מלון שקט, אך דורשת ויתור על הנחיית ההנהלה לטוס לחו\"ל בלבד.; אתונה עומדת בתקציב הקבוצה ומוגדרת כחו\"ל, אך מותנית בחידוש דרכון עבור יעל.; לונדון עונה על דרישת חו\"ל ותוקף הדרכונים של כולם, אך דורשת הגדלת תקציב מעבר ל-17,000 ש\"ח.",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: H-ETH-1, H-ETH-3; ATH: H-ATH-2; LON: H-LON-3. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 10,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: A-ETH-01, A-ETH-04, A-ETH-05, A-ETH-06, A-ETH-07, A-ETH-08, A-ETH-09, A-ETH-10; ATH: A-ATH-02, A-ATH-03, A-ATH-04, A-ATH-06, A-ATH-07, A-ATH-08, A-ATH-09; LON: A-LON-01, A-LON-04, A-LON-10. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 11,
+    "agent": "travel_agent",
+    "action": "veto",
+    "summary": "alternative 2: variety: A-ATH-06 (טברנה \"פלאקה\") חוזרת יותר מפעמיים אצל itai",
+    "round": 1
+  },
+  {
+    "step": 12,
+    "agent": "activities",
+    "action": "revise",
+    "summary": "ETH: A-ETH-01, A-ETH-04, A-ETH-05, A-ETH-06, A-ETH-07, A-ETH-08, A-ETH-09, A-ETH-10; ATH: A-ATH-02, A-ATH-03, A-ATH-04, A-ATH-06, A-ATH-07, A-ATH-08, A-ATH-09, A-ATH-10; LON: A-LON-01, A-LON-04, A-LON-10. כלים: get_activities",
+    "round": 2
+  },
+  {
+    "step": 13,
+    "agent": "travel_agent",
+    "action": "escalate",
+    "summary": "שלום נועה, כל היעדים נתקלו במחסום: האם תעדיפו לוותר על דרישת ההנהלה לחו\"ל ולצאת לאילת, לבקש מיעל לחדש דרכון שפג ב-20 במאי 2027 כדי לטוס לאתונה, או להגדיל את תקציב הקבוצה מ-17,000 ש\"ח ל-21,305 ש\"ח לפחות כדי לטוס ללונדון?",
+    "round": 2
+  }
+]

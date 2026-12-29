@@ -1,0 +1,44 @@
+{
+  "s2": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "s4": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "s3": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "s1": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "destination": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "hotels": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  },
+  "activities": {
+    "ok": true,
+    "models": [
+      "openrouter/google/gemini-3.8-flash"
+    ]
+  }
+}

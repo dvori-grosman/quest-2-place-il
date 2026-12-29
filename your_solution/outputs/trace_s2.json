@@ -1,0 +1,72 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "מבקש כרטיס הצעה לכל יעד: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "destination",
+    "action": "veto",
+    "summary": "ATH: הדרכון של יעל פג ב-2027-05-20 ונדרש תוקף עד 2027-06-15.",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "destination",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-1200 ₪, טיסות המעניקות זמן פעילות מקסימלי במחיר נוח; ATH: לא אפשרי, מ-7125 ₪, טיסות המאפשרות ניצול מרבי של זמן השהות; LON: אפשרי, מ-15625 ₪, טיסות במחיר הזול ביותר בהתאם למגבלת התקציב. כלים: get_entry_facts, get_transport",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-7600 ₪, קיים מלון שקט שמתאים לנועה.; ATH: אפשרי, מ-6160 ₪, אין מלון שקט ביעד.; LON: אפשרי, מ-5680 ₪, קיים מלון שקט שמתאים לנועה.. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-0 ₪, טבע ושקט לנועה (45-120 ש\"ח), חיי לילה לאיתי (90-110 ש\"ח), בעלויות נמוכות לרן.; ATH: אפשרי, מ-0 ₪, טבע ושקט לנועה (60-85 ש\"ח) וחיי לילה לאיתי (100 ש\"ח) במחיר נגיש לרן.; LON: אפשרי, מ-0 ₪, טבע ושקט חינמיים לנועה, וחיי לילה לאיתי (130-420 ש\"ח), בהתאמה לתקציב רן.. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "veto",
+    "summary": "LON: המינימום 21305 ₪, התקציב 17500 ₪",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "תדריך: ETH, מלונות עד 8000 ₪, פעילויות עד 6700 ₪. אילת היא היעד היחיד שעומד במגבלות התקציב ותוקף הדרכונים של כלל הנוסעים, ומספק מענה לבקשות השקט, הטבע וחיי הלילה.",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: H-ETH-1, H-ETH-2. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: A-ETH-01, A-ETH-02, A-ETH-03, A-ETH-04, A-ETH-05, A-ETH-06, A-ETH-07, A-ETH-08, A-ETH-09, A-ETH-10. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 10,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית עומדת בכל האילוצים",
+    "round": 1
+  }
+]

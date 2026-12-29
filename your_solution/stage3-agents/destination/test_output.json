@@ -1,0 +1,111 @@
+{
+  "cards": [
+    {
+      "destination": "ETH",
+      "possible": true,
+      "reason": "הכניסה אפשרית לכל הנוסעים ללא בעיות דרכון.",
+      "min_cost": 1200,
+      "fit": "טיסות המעניקות מקסימום זמן פעילות ביעד לקבוצה",
+      "transport": [
+        {
+          "transport_id": "T-ETH-F1",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-ETH-R2",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "documents": []
+    },
+    {
+      "destination": "ATH",
+      "possible": false,
+      "reason": "הדרכון של יעל בתוקף עד 2027-05-20 אך נדרש תוקף עד 2027-06-15.",
+      "min_cost": 7125,
+      "fit": "טיסות המאפשרות ניצול מרבי של ימי הטיול",
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-ATH-R2",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "documents": []
+    },
+    {
+      "destination": "LON",
+      "possible": true,
+      "reason": "הכניסה אפשרית לכל הנוסעים ונדרש מסמך כניסה.",
+      "min_cost": 15625,
+      "fit": "טיסות מוזלות המתאימות למסגרת התקציב של הקבוצה",
+      "transport": [
+        {
+          "transport_id": "T-LON-F2",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-LON-R2",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ]
+}

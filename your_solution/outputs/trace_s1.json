@@ -1,0 +1,65 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "מבקש כרטיס הצעה לכל יעד: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "destination",
+    "action": "veto",
+    "summary": "ATH: דרכונה של יעל בתוקף עד 2027-05-20 אך נדרש תוקף עד 2027-06-11.",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "destination",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-1200 ₪, טיסות מהירות המאפשרות ניצול מקסימלי של ימי החופשה.; ATH: לא אפשרי, מ-7125 ₪, טיסות המעניקות זמן פעילות מרבי ביעד.; LON: אפשרי, מ-15625 ₪, טיסות המאפשרות שעות פעילות רבות בלונדון.. כלים: get_entry_facts, get_transport",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-7600 ₪, קיים מלון שקט המתאים למי שביקשה שקט; ATH: אפשרי, מ-6160 ₪, אין ביעד מלון שקט; LON: אפשרי, מ-5680 ₪, קיים מלון שקט המתאים למי שביקשה שקט. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: אפשרי, מ-0 ₪, טבע ושקט החל מ-45 ש\"ח וחיי לילה החל מ-90 ש\"ח לאדם.; ATH: אפשרי, מ-0 ₪, טבע ושקט ברכבל ב-60 ש\"ח וחיי לילה ב-100 ש\"ח לאדם.; LON: אפשרי, מ-0 ₪, טבע ושקט בחינם בפארקים וחיי לילה ב-420 ש\"ח לאדם.. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "תדריך: ETH, מלונות עד 10000 ₪, פעילויות עד 25200 ₪. אילת נבחרה משום שהיא עונה על כל רצונות המטיילים לשקט, טבע וחיי לילה ללא צורך בהקלת אילוצים, ומותירה את העודף התקציבי הגדול ביותר.",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "hotels",
+    "action": "propose",
+    "summary": "ETH: H-ETH-1. כלים: get_hotels",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "activities",
+    "action": "propose",
+    "summary": "ETH: A-ETH-01, A-ETH-02, A-ETH-03, A-ETH-04, A-ETH-05, A-ETH-06, A-ETH-07, A-ETH-08, A-ETH-09, A-ETH-10. כלים: get_activities",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית עומדת בכל האילוצים",
+    "round": 1
+  }
+]
